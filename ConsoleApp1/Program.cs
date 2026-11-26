@@ -18,6 +18,7 @@
 //uppgift 3
 using System.Diagnostics;
 using System.IO.Pipes;
+using System.Runtime.InteropServices;
 
 // Console.WriteLine("skriv ditt användar namn");
 // string an = Console.ReadLine();
@@ -57,14 +58,39 @@ using System.IO.Pipes;
 // lö = Console.ReadLine();
 // }
 // Console.WriteLine("welcomen");
-while(5)
-{
-    string o = Console.ReadLine();
-    if (o >= 5)
-    {
-        Console.WriteLine("högre än 5!");
-    }
-}
+//upgft 6
+//  int a =5;   
+// while(a != 0)
+// {
+//     int f =0;
+//     string o = Console.ReadLine();
+//     int.TryParse(o, out f);
+
+//     if (f > 5)
+//     {
+//         Console.WriteLine("högre än 5!");
+//     }
+// a--;
+// }
+
+//uppgift 7
+// Console.WriteLine("hur mycket pengar har du");
+// bool lyckad = false;
+// while (lyckad != true)
+// {
+//     string d = Console.ReadLine();
+//     int t = 0;
+//     lyckad = int.TryParse(d, out t);
+//     if (lyckad != true)
+//     {
+//         Console.WriteLine("det moste vara ett nummer");
+//     }
+
+// }
+// Console.WriteLine("bra");
+
+//uppgift 8
+
 
 
 
