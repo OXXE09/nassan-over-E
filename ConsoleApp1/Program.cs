@@ -50,11 +50,23 @@ using System.IO.Pipes;
 // Console.ReadLine();
 
 //uppgift 5
-Console.WriteLine("vad är lösenordet");
-
-while (lö == "1234")
+// Console.WriteLine("vad är lösenordet");
+// string lö = "";
+// while (lö != "1234")
+// {
+// lö = Console.ReadLine();
+// }
+// Console.WriteLine("welcomen");
+while(5)
 {
-string lö = Console.ReadLine();
+    string o = Console.ReadLine();
+    if (o >= 5)
+    {
+        Console.WriteLine("högre än 5!");
+    }
 }
-Console.WriteLine("welcomen");
+
+
+
+
 Console.ReadLine();
