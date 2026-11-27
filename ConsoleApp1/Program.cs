@@ -89,10 +89,21 @@ using System.Runtime.InteropServices;
 // }
 // Console.WriteLine("bra");
 
-//uppgift 8
+//uppgift 10
+// int a = Random.Shared.Next(1, 10);
+// int c = 0;
+// while (c != a)
+// {
+//     string b = Console.ReadLine();
+    
+//     int.TryParse(b, out c);
+//     if (c != a)
+//     {
+//         Console.WriteLine("FEL");
+//     }
+// }
+
+// Console.WriteLine("DU HAR RÄTT");
 
 
-
-
-
-Console.ReadLine();
+// Console.ReadLine();
